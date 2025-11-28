@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="./image/favicon.ico" />
+    <title>flex box</title>
+  </head>
+  <!-- !▶️▶️▶️▶️▶️▶️ -->
+<body>
+<!-- ! header 0r part 1  -->
+ <!-- //get padding  -->
+    <header>
+      <!-- //get margin  -->
+       <!-- * اول اینجارو flex-direction: column; میدیم  -->
+      <div class="mhc">
+        <!-- logo book club -->
+        <img id="main-logo" src="./image/logo.svg" alt="tech book club" />
+        <!-- main content -->
+         <div class="ch">
+
+           <!--*ولی اینجا flex-direction: column تاثیر نداره پس میتونیم flex-direction:  رو به row تغیر بدیم  -->
+
+           <section class="content">
+            <!--  * محتوای داخل content برای رابطه نوه ای row نمیشن-->
+             <!-- * content & title -->
+              <!-- //Subset=زیر مجموعه -->
+             <div class="sch">
+               <h1>Join the ultimate tech book club</h1>
+               <p class="p1header">
+                 Turn your reading time into learning time with fellow tech
+                 enthusiasts. Get curated recommendations, join vibrant
+                 discussions, and level up your skills one chapter at a time.
+               </p>
+             </div>
+             <!-- * button & star -->
+             <div class="sch">
+               <button class="bh">REVIEW MEMBERSHIP OPTIONS <img src="./image/icon-arrow-down.svg" alt=""></button>
+               <!-- * image & star -->
+               <div class="personSh">
+                 <img style="height: 2.5rem;" src="./image/image-avatars.webp" alt="" />
+                 <div>
+                   <ul class="star">
+                     <li><img src="./image/icon-star.svg" alt="" /></li>
+                     <li><img src="./image/icon-star.svg" alt="" /></li>
+                     <li><img src="./image/icon-star.svg" alt="" /></li>
+                     <li><img src="./image/icon-star.svg" alt="" /></li>
+                     <li><img src="./image/icon-star.svg" alt="" /></li>
+                   </ul>
+                   <p class="p2header">200+ developers joined already</p>
+                 </div>
+               </div>
+             </div>
+           </section>
+           
+           <!--*main image -->
+           <section>
+             <img class="in" src="./image/image-hero-desktop.webp" alt="" />
+           </section>
+         </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- !part 2 -->
+      <section class="mp2">
+
+        <img
+          id="read-together"
+          src="./image/image-read-together-desktopcwrapMakeBeautiful.webp"
+          alt=""
+        />
+        <div class="cp2">
+          <h2>Read together,grow together</h2>
+          <ul class="ulp2">
+            <li>
+              <p>Monthly curated tech reads selected by industry experts</p>
+            </li>
+            <li>
+              <p>Virtual and in-person meetups for deep-dive discussions</p>
+            </li>
+            <li><p>Early access to new tech book releases</p></li>
+            <li><p>Author Q&A sessions with tech thought leaders</p></li>
+          </ul>
+        </div>
+      </section>
+      <!-- !part 3 -->
+      <section class="mp3">
+        <div class="cp3">
+          <h2>
+            Not your average book
+            <span class="sip3">
+              club
+              <img src="./image/pattern-circle.png" alt="" />
+            </span>
+          </h2>
+          <p>
+            Connect with a community that speaks your language - from
+            <span class="bold">Python</span> to <span class="bold">TypeScript</span> and everything in
+            between. Our discussions blend technical depth with practical
+            applications.
+          </p>
+        </div>
+        <div class="ip3">
+          <img id="not-average" src="./image/image-not-average-desktop.webp" alt="" />
+          <div id="techl">
+
+            <img  src="./image/logos-tech.svg" alt="" />
+          </div>
+        </div>
+      </section>
+      <!-- !part 4 -->
+      <section class="mp4">
+        <div class="cp4">
+          <h2>Your tech reading journey</h2>
+          <ul>
+            <li>
+              <div class="Slip4">
+                <span class="number-sin">
+                  <h3>1</h3>
+                </span>
+                <p>Choose your membership tier</p>
+              </div>
+            </li>
+            <li>
+              <div class="Slip4">
+                <span class="number-sin">
+                  <h3>2</h3>
+                </span>
+                <p>Get your monthly book selection</p>
+              </div>
+            </li>
+            <li>
+              <div class="Slip4">
+                 <span class="number-sin">
+                  <h3>3</h3>
+                </span>
+                <p>Join our discussion forums</p>
+              </div>
+            </li>
+            <li>
+              <div class="Slip4">
+                <span class="number-sin">
+                  <h3>4</h3>
+                </span>
+                <p>Attend exclusive meetups</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <!-- //<img src="./image/pattern-glow.svg" alt="" /> -->
+      </section>
+      <!-- !part 5 -->
+      <section class="">
+        <div>
+          <h2>Membership options</h2>
+          <ul>
+            <li>
+              <section>
+                <h3>Starter</h3>
+                <div>
+                  <p>$19<span>/month</span></p>
+                </div>
+              </section>
+              <!-- * border buttom=</hr> -->
+              <div></div>
+              <ul>
+                <li><p>1 book/month</p></li>
+
+                <li><p>Online forums</p></li>
+              </ul>
+              <button class="buttonlite">SUBSCRIBE NOW</button>
+            </li>
+
+            <li>
+              <section>
+                <h3>pro</h3>
+                <div>
+                  <p>$29<span>/month</span></p>
+                </div>
+              </section>
+              <!-- * border buttom=</hr> -->
+              <div></div>
+
+              <ul>
+                <li><p>2book/month</p></li>
+
+                <li><p>Virtual meetups</p></li>
+              </ul>
+              <button class="buttonlite">SUBSCRIBE NOW</button>
+            </li>
+
+            <li>
+              <section>
+                <h3>Enterprise</h3>
+                <div>
+                  <p>Custom</p>
+                </div>
+              </section>
+              <!-- * border buttom=</hr> -->
+              <div></div>
+              <ul>
+                <li><p>Team access</p></li>
+
+                <li><p>Private sessions</p></li>
+              </ul>
+              <button class="buttonlite">TALK TO US</button>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <!-- !part 6 -->
+      <section class="">
+        <div>
+          <ul class="star">
+            <li><img src="./image/icon-star.svg" alt="" /></li>
+            <li><img src="./image/icon-star.svg" alt="" /></li>
+            <li><img src="./image/icon-star.svg" alt="" /></li>
+            <li><img src="./image/icon-star.svg" alt="" /></li>
+            <li><img src="./image/icon-star.svg" alt="" /></li>
+          </ul>
+        </div>
+        <div>
+          <p>
+            'This book club transformed my technical reading from a solitary
+            activity into an enriching community experience. The discussions are
+            gold!'
+          </p>
+        </div>
+        <div>
+          <p>Sarah Chen, Software Architect</p>
+        </div>
+      </section>
+    </main>
+    <!-- ! footer or part 7-->
+    <footer>
+      <div>
+        <h2>Ready to debug your reading list?</h2>
+        <div>
+          <button>
+            REVIEW MEMBERSHIP OPTIONS
+            <img src="./image/icon-arrow-up.svg" alt="" />
+          </button>
+          <div>
+            <ul class="star">
+              <li><img src="./image/icon-star.svg" alt="" /></li>
+              <li><img src="./image/icon-star.svg" alt="" /></li>
+              <li><img src="./image/icon-star.svg" alt="" /></li>
+              <li><img src="./image/icon-star.svg" alt="" /></li>
+              <li><img src="./image/icon-star.svg" alt="" /></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <hr />
+      <div>
+        <div>
+          <p>© 2024 – Tech Book Clubp</p>
+          <ul>
+            <li><img src="./image/logo-bluesky.svg" alt="" /></li>
+            <li><img src="./image/logo-linkedin.svg" alt="" /></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

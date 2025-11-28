@@ -1,0 +1,294 @@
+/* !سوالات   */
+/* ? این چی میشه  */
+/* img {
+    overflow-clip-margin: content-box;
+    overflow: clip;
+    } */
+/*? fit-content*/
+/* ? background-position-x: -400px; */
+/* ?background: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%); */
+
+@font-face {
+  font-family: title;
+  src: url(./font/2V0PKIcADoYhV6w87xrTKjs4CYElh_VS9YA4TlTnaTq9wQ.woff2);
+}
+@font-face {
+  font-family: tex;
+  src: url(./font/UcCo3FwrK3iLTcviYwY.woff2);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+main {
+  max-width: 1170px;
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 7.5rem auto 7.5rem auto;
+  gap: 7.5rem;
+}
+
+ul {
+  list-style: none;
+}
+/* * اگر background استفاده کنی background-image عمال نمیشه  */
+header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  background-image: url(./image/pattern-light-bg.svg);
+  background-color: #faf5f3;
+  padding: 32px 0 66px 0;
+  /*  */
+  padding-inline: 1rem;
+  /*  */
+  overflow-x: clip;
+}
+.bold {
+  font-weight: 600;
+}
+.mhc {
+  margin-inline-start: auto;
+  margin-inline-end: auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5rem;
+  max-width: 73.125rem;
+}
+.ch {
+  display: flex;
+  justify-content: space-between;
+  /* چرا gapتوی سورس کد نبود */
+  gap: 4rem;
+}
+/** مشکل بزرگی لوگو رو برطرف کرد*/
+#main-logo {
+  width: fit-content;
+  height: fit-content;
+}
+h1 {
+  font-family: title;
+  font-size: 3.875rem;
+  font-weight: bold;
+  /*  1.2 حالت نرمال */
+  line-height: 120%;
+  /* cp */
+  background: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%);
+  background-clip: text;
+  color: transparent;
+}
+h2 {
+  margin: 0;
+  font-size: 50px;
+  font-weight: 600;
+  line-height: 130%;
+  letter-spacing: -2px;
+  font-family: title;
+  color: #062630;
+}
+p {
+  font-size: 20px;
+  letter-spacing: -0.5px;
+  line-height: 140%;
+  font-family: tex;
+  color: #385159;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2rem;
+}
+.sch {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.in {
+  width: 33.5rem;
+  height: fit-content;
+  border-radius: 0.75rem;
+}
+.star {
+  display: flex;
+}
+.p1header {
+  font-family: tex;
+  font-size: 1.25rem;
+  line-height: 140%;
+  letter-spacing: -0.5px;
+  color: #385159;
+}
+
+button {
+  min-height: 4rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px #062630 solid;
+  padding-inline: 1.5rem;
+  letter-spacing: -1px;
+  line-height: 130%;
+  border-radius: 0.5rem;
+  font-family: title;
+  color: #062630;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bh {
+  width: fit-content;
+  font-size: 1rem;
+  gap: 1rem;
+  background-color: #fff5ef;
+  /* cp ↓*/
+  background-position-x: -400px;
+}
+.bh:hover {
+  transition: 200ms;
+  /* cp↓ */
+  background: no-repeat linear-gradient(90deg, #ffe2d1, #fff5ef);
+}
+.personSh {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.p2header {
+  font-family: tex;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: -1px;
+  color: #385159;
+}
+.mp2 {
+  display: flex;
+  justify-content: center;
+  gap: 5rem;
+}
+#read-together {
+  width: 35rem;
+  height: fit-content;
+  border-radius: 0.75rem;
+}
+.ulp2 {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 420px;
+}
+.ulp2 > li {
+  width: fit-content;
+  font-family: tex;
+  font-size: 20px;
+  color: #385159;
+  letter-spacing: -0.5px;
+  line-height: 140%;
+  /* ________ */
+  padding-left: 42px;
+  /* cp */
+  display: list-item;
+  background-image: url(./image/icon-check.svg);
+  background-repeat: no-repeat;
+  background-position: centet left;
+}
+.cp2 {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+}
+.mp3 {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  justify-content: space-between;
+}
+.cp3 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+#not-average {
+  width: 530px;
+  height: auto;
+  border-radius: 0.75rem;
+}
+.ip3 {
+  /* ?چرا با img رفتم کار نکرد */
+  position: relative;
+}
+#techl {
+  position: absolute;
+  top: 340px;
+  right: 20px;
+}
+
+.sip3 {
+  /* با این والد رو مشخص کردیم  */
+  position: relative;
+}
+.sip3 > img {
+  /*  با این فرزند  رو مشخص کردیم*/
+  position: absolute;
+  /* ⇒ حالا مغیت فرزند نسبت به والد تایین میشه */
+  right: -10px;
+  /* ? -10px رو از کجا فهمیدیم */
+}
+.mp4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-image: url(./image/pattern-light-bg.svg);
+  background-color: #faf5f3;
+  border-radius: 0.75rem;
+  width: 100%;
+  height: fit-content;
+  padding: 80px 60px;
+}
+.cp4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1050px;
+  gap: 64px;
+}
+.number-sin {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border: 2px #062630 solid;
+  border-radius: 4px;
+  justify-content: center;
+  align-items: center;
+  color: #062630;
+}
+.Slip4 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.cp4 > ul {
+  display: flex;
+  max-width: 1050px;
+  width: 100%;
+  gap: 48px;
+}
+.Slip4 > p {
+  font-family: title;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 130%;
+}
