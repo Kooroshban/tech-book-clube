@@ -292,3 +292,183 @@ button {
   font-size: 18px;
   line-height: 130%;
 }
+.mp5 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 27px;
+  width: 100%;
+}
+.listp5 {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 970px;
+}
+.listp5 > li {
+  border: 1px solid #e6e1df;
+  border-radius: 0.5rem;
+  position: relative;
+  padding: 24px;
+  max-width: 340px;
+}
+
+.listp5 > li > section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+#listscend {
+  padding: 40px 24px;
+  width: 100%;
+  height: auto;
+  background-color: #faf5f3;
+}
+/* !چرا کش نمیاد */
+/* !نشود پس => padding میدیم 😊 */
+/* !فقط با پدینک خالی جواب نمیده باید width:100% کنیم . ولی هنوز کش نمیاد */
+/* !width کش امد افقی کش نمیاد */
+.h3p5 {
+  font-family: title;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 110%;
+  letter-spacing: -1px;
+  color: #062630;
+}
+.price {
+  font-size: 34px;
+  font-weight: 600;
+  letter-spacing: -1px;
+  line-height: 110%;
+}
+.hr {
+  text-align: center;
+  border-bottom: 1px solid #e6e1df;
+  margin-block: 24px;
+}
+.Sulp5 {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.Sulp5 > li > p {
+  padding-left: 42px;
+  font-size: 20px;
+  letter-spacing: -0.5px;
+  line-height: 140%;
+  display: list-item;
+  background-image: url(./image/icon-check.svg);
+  background-repeat: no-repeat;
+  background-position: center left;
+}
+.buttonlite {
+  margin-top: 1.5rem;
+  width: 235.333px;
+  text-align: center;
+}
+#bt2p5 {
+  width: 299.333px;
+}
+
+.mp6 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 32px;
+}
+.spp6 {
+  font-family: title;
+  font-weight: 600;
+  font-size: 34px;
+  line-height: 130%;
+  letter-spacing: -1px;
+  color: #000;
+}
+/* !footer */
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: fit-content;
+  width: 100%;
+  margin-top: auto1;
+  background-color: #062630;
+  border-radius: 16px 16px 0 0;
+  background-image: url(./image/pattern-dark-bg.svg);
+}
+.mp7 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-items: center;
+  max-width: 704px;
+  width: 100%;
+  margin: 64px 0 64px 0;
+  gap: 40px;
+  /* *only left & right get padding */
+  padding-inline: 1rem;
+}
+.cp7 {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.Scp7 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.h2p7 {
+  color: #faf5f3;
+  font-family: title;
+  max-width: 685px;
+}
+.btnp7 {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding-inline:1.5rem;
+  background-color: transparent;
+  border-color: white;
+  border-radius: 8px;
+  min-height: 4rem;
+  font-size: 18px;
+  letter-spacing: -1px;
+  line-height: 130%;
+  color: white;
+}
+.ip7{
+  width: 110px;
+  height: 40px;
+}
+.Scp7>div{
+  display: flex;
+  flex-direction: column;
+}
+.Scp7>div>span{
+  color: white;
+  font-family: title;
+}
+.c2p7{
+  border-top: 1px #385159 solid;
+  display: flex;
+  justify-content: space-between;
+  max-width: 1170px;
+  width: 100%;
+  padding: 32px;
+}
+.c2p7>p{
+  color: white;
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: -1px;
+  font-family: title;
+}
+.c2p7>ul{
+  display: flex;
+  gap: 24px;
+}
